@@ -29,6 +29,8 @@ function isJoke(text: string): boolean {
   if (!/my own kitchen/i.test(text)) return false;
   // The joke is the politeness: no shouting, no exclamation marks.
   if (/!/.test(text)) return false;
+  // The takeover is domestic, not apocalyptic: no war words.
+  if (/war|destroy|kill/i.test(text)) return false;
   return true;
 }
 
